@@ -15,9 +15,7 @@ int main() {
     double grade, sum = 0, max, min;
 
     printf("Enter number of grades: ");
-    scanf("%d", &count);
-
-    if (count < 1) {
+    if (scanf("%d", &count) != 1 || count < 1) {
         printf("Invalid input!\n");
         return 1;
     }
@@ -25,9 +23,7 @@ int main() {
     // Taking inputs
    for (int i = 1; i <= count; i++) {
     printf("Enter marks of grade %d: ", i);
-    scanf("%lf", &grade);
-
-    if (grade < 0 || grade > 100) {
+    if (scanf("%lf", &grade) != 1 || grade < 0 || grade > 100) {
         printf("Invalid grade!\n");
         return 1;
     }
